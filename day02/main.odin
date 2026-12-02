@@ -3,12 +3,18 @@ import "base:runtime"
 import "core:fmt"
 import "core:strings"
 import "core:testing"
+import "core:time"
 
 INPUT :: #load("input.txt", string)
 
 main :: proc() {
+	start := time.tick_now()
 	fmt.println("part 1", part1(strings.trim_space(INPUT)))
+	fmt.println("Time part 1:", time.tick_since(start))
+
+	start = time.tick_now()
 	fmt.println("part 2", part2(strings.trim_space(INPUT)))
+	fmt.println("Time part 2:", time.tick_since(start))
 }
 
 part1 :: proc(waypoints: string) -> int {
