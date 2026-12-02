@@ -1,6 +1,5 @@
 package main
 import "core:fmt"
-import "core:os"
 import "core:testing"
 import "core:math"
 import "core:strconv"
@@ -10,7 +9,6 @@ import "core:strings"
 INPUT :: #load("input.txt", string)
 
 main :: proc() {
-
     fmt.println("part 1", part1(parse_input(INPUT)))
     fmt.println("part 2", part2(parse_input(INPUT)))
 }
